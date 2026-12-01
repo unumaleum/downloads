@@ -10,6 +10,14 @@
    "sha256": "bddb04a1fb532cb2788375e35bbe87d70a0a8c94c0b2d12e8cf49a3e741eb11b",
    "size": 46354432
   },
+  "factorycalibration": {
+   "name": "Exeltech Factory Calibration Tool",
+   "version": "2.0.1",
+   "file": "FactoryCalibration-2.0.1-x64.msi",
+   "url": "https://github.com/unumaleum/downloads/releases/download/factorycalibration-2.0.1/FactoryCalibration-2.0.1-x64.msi",
+   "sha256": "d9077ca989bf970e14076aae1d32ecaa2cb6121e580804a28e0261cb7fa6baa0",
+   "size": 46817280
+  },
   "alarm-configuration-tool": {
    "name": "Alarm Configuration Tool",
    "version": "2.0.8",
