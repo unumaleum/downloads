@@ -1,14 +1,14 @@
 {
  "page": "https://downloads.exeltech.com/",
- "updated": "2026-11-08",
+ "updated": "2026-12-01",
  "programs": {
   "statusboost": {
    "name": "StatusBoost .NET",
-   "version": "2.0.15",
-   "file": "StatusBoost.NET-2.0.15-x64.msi",
-   "url": "https://github.com/unumaleum/downloads/releases/download/statusboost-2.0.15/StatusBoost.NET-2.0.15-x64.msi",
-   "sha256": "546408d9576920666d300df6d834f5452b0f587c4e9e21610c2df9b435afe33c",
-   "size": 46350336
+   "version": "2.0.16",
+   "file": "StatusBoost.NET-2.0.16-x64.msi",
+   "url": "https://github.com/unumaleum/downloads/releases/download/statusboost-2.0.16/StatusBoost.NET-2.0.16-x64.msi",
+   "sha256": "bddb04a1fb532cb2788375e35bbe87d70a0a8c94c0b2d12e8cf49a3e741eb11b",
+   "size": 46354432
   },
   "alarm-configuration-tool": {
    "name": "Alarm Configuration Tool",
