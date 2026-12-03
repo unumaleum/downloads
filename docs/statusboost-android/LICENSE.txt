@@ -45,9 +45,10 @@ and no user accounts.
 
 StatusBoost communicates only with the Exeltech systems on your local
 network. When you open Find Systems it searches the local network for
-them (UDP port 6006), and it reads them (Modbus TCP port 502). It only
-reads: it never changes a system's configuration or settings. What it
-reads and the systems you add stay on your device.
+them (UDP port 6006), and it reads them (Modbus TCP port 502). It also
+allows configuration changes: it changes a system's settings only when
+you change them in System Configuration and tap Update. What it reads
+and the systems you add stay on your device.
 
 6. No warranty
 

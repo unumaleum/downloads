@@ -51,6 +51,7 @@
   .self { color: var(--muted); text-decoration: none; font-weight: 400; margin-left: 0.3rem; opacity: 0.55; }
   .self:hover, .self:focus-visible { color: var(--link); opacity: 1; }
   .summary { color: var(--muted); text-align: center; margin: 0 auto 1.4rem; max-width: 28rem; }
+  .summary.scope { margin-top: -1.1rem; }
   .action { text-align: center; }
   .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "b1 b2" "f1 f2"; gap: 0 1.6rem; }
   .pair .b1 { grid-area: b1; } .pair .b2 { grid-area: b2; scroll-margin-top: 1rem; } .pair .f1 { grid-area: f1; } .pair .f2 { grid-area: f2; }
@@ -131,19 +132,19 @@
 <h1>StatusBoost for Android</h1>
 <p class="lead">See the status of your Exeltech power systems from your Android phone or tablet.</p>
 </div>
-<div class="action" style="margin-top: 1.8rem"><a class="download" href="StatusBoost-Android-1.3.apk"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10.5 5 5 5-5"/><path d="M5 20h14"/></svg> Download StatusBoost for Android</a></div>
-<p class="facts">Version 1.3 &middot; Android 8.0 or later &middot; 1.5 MB &middot; Free for Exeltech customers &middot; <a href="LICENSE.txt">License</a></p>
+<div class="action" style="margin-top: 1.8rem"><a class="download" href="StatusBoost-Android-1.4.apk"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10.5 5 5 5-5"/><path d="M5 20h14"/></svg> Download StatusBoost for Android</a></div>
+<p class="facts">Version 1.4 &middot; Android 8.0 or later &middot; 1.5 MB &middot; Free for Exeltech customers &middot; <a href="LICENSE.txt">License</a></p>
 <p class="facts">By downloading it, you accept its <a href="#license">license</a>.</p>
 
 <h2>Install it</h2>
 <ol>
-<li>On your phone or tablet, open the file you downloaded, <b>StatusBoost-Android-1.3.apk</b>.</li>
+<li>On your phone or tablet, open the file you downloaded, <b>StatusBoost-Android-1.4.apk</b>.</li>
 <li>If Android asks, allow your browser to install apps, then tap <b>Install</b>.</li>
 <li>Open StatusBoost. When it asks for access to devices on your local network, allow it: StatusBoost needs it to find and read your systems.</li>
 </ol>
 <p>To update, download the new version and install it over the old one. Your saved systems are kept.</p>
-<p>StatusBoost only reads: it never changes a system's settings. To look around without a system, tap <b>+</b>, then <b>Add Demo Systems</b>: they show simulated data and contact no device.</p>
-<p class="check">To check the download, the SHA-256 of StatusBoost-Android-1.3.apk is<br><span class="hash">9866173a648901027beb93afdad09b1e7035f5c6f6a91848b8f470d425f8ebab</span></p>
+<p>StatusBoost changes a system's settings only from System Configuration, when you tap Update. To look around without a system, tap <b>+</b>, then <b>Add Demo Systems</b>: they show simulated data and contact no device.</p>
+<p class="check">To check the download, the SHA-256 of StatusBoost-Android-1.4.apk is<br><span class="hash">5165bb4ebf6bb8134216d196613b6cf631e21ed7bd9f0a89202900226b9e21e6</span></p>
 <p>On Windows, use <a href="../#statusboost">StatusBoost .NET</a>. On iPhone and iPad, see <a href="../statusboost-ios/">StatusBoost for iPhone</a>.</p>
 
 <h2 id="license">License</h2>
@@ -194,9 +195,10 @@ and no user accounts.
 
 StatusBoost communicates only with the Exeltech systems on your local
 network. When you open Find Systems it searches the local network for
-them (UDP port 6006), and it reads them (Modbus TCP port 502). It only
-reads: it never changes a system&#x27;s configuration or settings. What it
-reads and the systems you add stay on your device.
+them (UDP port 6006), and it reads them (Modbus TCP port 502). It also
+allows configuration changes: it changes a system&#x27;s settings only when
+you change them in System Configuration and tap Update. What it reads
+and the systems you add stay on your device.
 
 6. No warranty
 
@@ -238,7 +240,7 @@ https://www.exeltech.com
 <footer class="site-footer">
   <div class="inner">
     <p>Questions? <a href="https://exeltech.com/contact-us/">Contact Exeltech</a> or see our <a href="https://exeltech.com/support-topics/">support topics</a>.</p>
-    <p class="muted">Page updated 1 December 2026 &middot; <a href="https://exeltech.com/">exeltech.com</a></p>
+    <p class="muted">Page updated 2 December 2026 &middot; <a href="https://exeltech.com/">exeltech.com</a></p>
   </div>
 </footer>
 </body>
