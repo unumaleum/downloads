@@ -1,30 +1,30 @@
 {
  "page": "https://downloads.exeltech.com/",
- "updated": "2026-12-02",
+ "updated": "2026-12-10",
  "programs": {
   "statusboost": {
    "name": "StatusBoost .NET",
-   "version": "2.0.16",
-   "file": "StatusBoost.NET-2.0.16-x64.msi",
-   "url": "https://github.com/unumaleum/downloads/releases/download/statusboost-2.0.16/StatusBoost.NET-2.0.16-x64.msi",
-   "sha256": "bddb04a1fb532cb2788375e35bbe87d70a0a8c94c0b2d12e8cf49a3e741eb11b",
-   "size": 46354432
+   "version": "2.0.17",
+   "file": "StatusBoost.NET-2.0.17-x64.msi",
+   "url": "https://github.com/unumaleum/downloads/releases/download/statusboost-2.0.17/StatusBoost.NET-2.0.17-x64.msi",
+   "sha256": "07c33fcdea3a3d13b7f3b17a2b94ebf8165a0a626111baed3f686a011fb5fe20",
+   "size": 46383104
   },
   "factorycalibration": {
    "name": "Exeltech Factory Calibration Tool",
-   "version": "2.0.2",
-   "file": "FactoryCalibration-2.0.2-x64.msi",
-   "url": "https://github.com/unumaleum/downloads/releases/download/factorycalibration-2.0.2/FactoryCalibration-2.0.2-x64.msi",
-   "sha256": "89a807f27031b0dfaaa422d6bc62cc7596c006677e8b9d40acdc18d44b63b12c",
-   "size": 46800896
+   "version": "2.0.3",
+   "file": "FactoryCalibration-2.0.3-x64.msi",
+   "url": "https://github.com/unumaleum/downloads/releases/download/factorycalibration-2.0.3/FactoryCalibration-2.0.3-x64.msi",
+   "sha256": "c3971058ac03e71888305109540957ae5d9a4e1c56d4b8b431dba6c633a5b4dc",
+   "size": 46809088
   },
   "alarm-configuration-tool": {
    "name": "Alarm Configuration Tool",
-   "version": "2.0.8",
+   "version": "2.0.9",
    "file": "ConfigurationTool.exe",
-   "url": "https://github.com/unumaleum/downloads/releases/download/configurationtool-2.0.8/ConfigurationTool.exe",
-   "sha256": "af67198abfc2a6431d86f2bd9d49cb81529e4cfc8451d4efeb9bbaa6dd3dd099",
-   "size": 52127408
+   "url": "https://github.com/unumaleum/downloads/releases/download/configurationtool-2.0.9/ConfigurationTool.exe",
+   "sha256": "b43b344d6d6ad5c70f878252095b12dd4388261f708ea8ed7940114bc1c38e68",
+   "size": 52127008
   }
  }
 }
